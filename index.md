@@ -2,7 +2,7 @@
 body_class: index-page
 ---
 
-共 3520 篇文章
+共 3557 篇文章
 
 <a class="tree-file" href="推荐资源">推荐资源</a>
 
@@ -3843,6 +3843,52 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/18.Once_Upon_a_Country_中文/32_第三十二章_老虎">32_第三十二章_老虎</a>
 <a class="tree-file" href="102. 阅读/18.Once_Upon_a_Country_中文/33_第三十三章_完美犯罪">33_第三十三章_完美犯罪</a>
 <a class="tree-file" href="102. 阅读/18.Once_Upon_a_Country_中文/34_尾声_夜行">34_尾声_夜行</a>
+</details>
+<details class="tree-folder" id="102-阅读-19-Mama-Bear-Apologetics-Ferrer">
+<summary class="tree-dir">19_Mama_Bear_Apologetics_Ferrer<a class="anchor-link" href="#102-阅读-19-Mama-Bear-Apologetics-Ferrer">#</a></summary>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/README">README</a>
+<details class="tree-folder" id="102-阅读-19-Mama-Bear-Apologetics-Ferrer-全文翻译">
+<summary class="tree-dir">全文翻译<a class="anchor-link" href="#102-阅读-19-Mama-Bear-Apologetics-Ferrer-全文翻译">#</a></summary>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/00_前言与导论">00_前言与导论</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/01_第一章_召集熊妈妈们">01_第一章_召集熊妈妈们</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/02_第二章_如何做熊妈妈">02_第二章_如何做熊妈妈</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/03_第三章_有辨识力的熊妈妈">03_第三章_有辨识力的熊妈妈</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/04_第四章_语言盗用">04_第四章_语言盗用</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/05_第五章_自助主义">05_第五章_自助主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/06_第六章_自然主义">06_第六章_自然主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/07_第七章_怀疑主义">07_第七章_怀疑主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/08_第八章_后现代主义">08_第八章_后现代主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/09_第九章_道德相对主义">09_第九章_道德相对主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/10_第十章_情感主义">10_第十章_情感主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/11_第十一章_多元主义">11_第十一章_多元主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/12_第十二章_新灵性">12_第十二章_新灵性</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/13_第十三章_马克思主义">13_第十三章_马克思主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/14_第十四章_女性主义">14_第十四章_女性主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/15_第十五章_进步基督教">15_第十五章_进步基督教</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/16_第十六章_如何行动_结语与推荐阅读">16_第十六章_如何行动_结语与推荐阅读</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/全文翻译/17_尾注">17_尾注</a>
+</details>
+<details class="tree-folder" id="102-阅读-19-Mama-Bear-Apologetics-Ferrer-学习笔记">
+<summary class="tree-dir">学习笔记<a class="anchor-link" href="#102-阅读-19-Mama-Bear-Apologetics-Ferrer-学习笔记">#</a></summary>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/00_前言与导论">00_前言与导论</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/01_第一章_召集熊妈妈们">01_第一章_召集熊妈妈们</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/02_第二章_如何做熊妈妈">02_第二章_如何做熊妈妈</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/03_第三章_有辨识力的熊妈妈">03_第三章_有辨识力的熊妈妈</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/04_第四章_语言盗用">04_第四章_语言盗用</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/05_第五章_自助主义">05_第五章_自助主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/06_第六章_自然主义">06_第六章_自然主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/07_第七章_怀疑主义">07_第七章_怀疑主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/08_第八章_后现代主义">08_第八章_后现代主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/09_第九章_道德相对主义">09_第九章_道德相对主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/10_第十章_情感主义">10_第十章_情感主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/11_第十一章_多元主义">11_第十一章_多元主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/12_第十二章_新灵性">12_第十二章_新灵性</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/13_第十三章_马克思主义">13_第十三章_马克思主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/14_第十四章_女性主义">14_第十四章_女性主义</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/15_第十五章_进步基督教">15_第十五章_进步基督教</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/16_第十六章_如何行动_结语">16_第十六章_如何行动_结语</a>
+<a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/17_各章推荐阅读资源">17_各章推荐阅读资源</a>
+</details>
 </details>
 <details class="tree-folder" id="102-阅读-40-day-luther">
 <summary class="tree-dir">40-day-luther<a class="anchor-link" href="#102-阅读-40-day-luther">#</a></summary>
