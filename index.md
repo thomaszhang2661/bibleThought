@@ -3897,27 +3897,27 @@ body_class: index-page
 <summary class="tree-dir">全文翻译<a class="anchor-link" href="#102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-全文翻译">#</a></summary>
 <a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/00_前言与导论">00_前言与导论</a>
 <a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/01_第一章_诸宗教的不相容">01_第一章_诸宗教的不相容</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_上">02_第二章_上</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_下">03_第二章_下</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_上">04_第三章_上</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_中">05_第三章_中</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_下">06_第三章_下</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_上">07_第四章_上</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_下">08_第四章_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_真理问题_上">02_第二章_真理问题_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_真理问题_下">03_第二章_真理问题_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_证据标准_上">04_第三章_证据标准_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_证据标准_中">05_第三章_证据标准_中</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_证据标准_下">06_第三章_证据标准_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_成文启示_上">07_第四章_成文启示_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_成文启示_下">08_第四章_成文启示_下</a>
 <a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/09_第五章_人的困境与基督教启示">09_第五章_人的困境与基督教启示</a>
 <a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/10_第六章_人心的渴望">10_第六章_人心的渴望</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章">11_第七章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章_不可沉默">11_第七章_不可沉默</a>
 </details>
 <details class="tree-folder" id="102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-学习笔记">
 <summary class="tree-dir">学习笔记<a class="anchor-link" href="#102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-学习笔记">#</a></summary>
 <a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/00_前言与导论">00_前言与导论</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章">01_第一章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章">02_第二章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章">03_第三章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章">04_第四章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章">05_第五章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章">06_第六章</a>
-<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章">07_第七章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章_诸宗教的不相容">01_第一章_诸宗教的不相容</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章_真理问题">02_第二章_真理问题</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章_证据标准">03_第三章_证据标准</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章_成文启示">04_第四章_成文启示</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章_人的困境与基督教启示">05_第五章_人的困境与基督教启示</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章_人心的渴望">06_第六章_人心的渴望</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章_不可沉默">07_第七章_不可沉默</a>
 </details>
 </details>
 <details class="tree-folder" id="102-阅读-21-Theologia-et-Apologia-Rosenbladt">
