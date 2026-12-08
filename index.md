@@ -2,7 +2,7 @@
 body_class: index-page
 ---
 
-共 3557 篇文章
+共 3617 篇文章
 
 <a class="tree-file" href="推荐资源">推荐资源</a>
 
@@ -3888,6 +3888,84 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/15_第十五章_进步基督教">15_第十五章_进步基督教</a>
 <a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/16_第十六章_如何行动_结语">16_第十六章_如何行动_结语</a>
 <a class="tree-file" href="102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/17_各章推荐阅读资源">17_各章推荐阅读资源</a>
+</details>
+</details>
+<details class="tree-folder" id="102-阅读-20-Tractatus-Logico-Theologicus-Montgomery">
+<summary class="tree-dir">20_Tractatus_Logico-Theologicus_Montgomery<a class="anchor-link" href="#102-阅读-20-Tractatus-Logico-Theologicus-Montgomery">#</a></summary>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/README">README</a>
+<details class="tree-folder" id="102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-全文翻译">
+<summary class="tree-dir">全文翻译<a class="anchor-link" href="#102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-全文翻译">#</a></summary>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/00_前言与导论">00_前言与导论</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/01_第一章_诸宗教的不相容">01_第一章_诸宗教的不相容</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_上">02_第二章_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_下">03_第二章_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_上">04_第三章_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_中">05_第三章_中</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_下">06_第三章_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_上">07_第四章_上</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_下">08_第四章_下</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/09_第五章_人的困境与基督教启示">09_第五章_人的困境与基督教启示</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/10_第六章_人心的渴望">10_第六章_人心的渴望</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章">11_第七章</a>
+</details>
+<details class="tree-folder" id="102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-学习笔记">
+<summary class="tree-dir">学习笔记<a class="anchor-link" href="#102-阅读-20-Tractatus-Logico-Theologicus-Montgomery-学习笔记">#</a></summary>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/00_前言与导论">00_前言与导论</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章">01_第一章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章">02_第二章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章">03_第三章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章">04_第四章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章">05_第五章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章">06_第六章</a>
+<a class="tree-file" href="102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章">07_第七章</a>
+</details>
+</details>
+<details class="tree-folder" id="102-阅读-21-Theologia-et-Apologia-Rosenbladt">
+<summary class="tree-dir">21_Theologia_et_Apologia_Rosenbladt<a class="anchor-link" href="#102-阅读-21-Theologia-et-Apologia-Rosenbladt">#</a></summary>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/README">README</a>
+<details class="tree-folder" id="102-阅读-21-Theologia-et-Apologia-Rosenbladt-全文翻译">
+<summary class="tree-dir">全文翻译<a class="anchor-link" href="#102-阅读-21-Theologia-et-Apologia-Rosenbladt-全文翻译">#</a></summary>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/00_传记导论与作者简介">00_传记导论与作者简介</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/01_蒙哥马利_路德宗神学的护教推力">01_蒙哥马利_路德宗神学的护教推力</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/02_马林森_十字架的认识论">02_马林森_十字架的认识论</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/03_斯普罗尔_圣经无误论的理据">03_斯普罗尔_圣经无误论的理据</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据">04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范">05_缪勒_后基督教世界中的基督教与学术_路易斯的典范</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/06_里奇_路易斯论报道文体与圣经批评">06_里奇_路易斯论报道文体与圣经批评</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/07_弗朗西斯科_路德对伊斯兰教的批判与回应">07_弗朗西斯科_路德对伊斯兰教的批判与回应</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/08_马斯_悔改在路德神学发展中的位置">08_马斯_悔改在路德神学发展中的位置</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/09_帕克斯_路德宗对唯独圣经的解释与辩护">09_帕克斯_路德宗对唯独圣经的解释与辩护</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰">10_皮尔森_克姆尼茨的珍珠对路德的玫瑰</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/11_范福尔希斯_真基督教与路德宗正统_阿恩特">11_范福尔希斯_真基督教与路德宗正统_阿恩特</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/12_卡斯特尔_公民改革者_梅兰希顿与培根">12_卡斯特尔_公民改革者_梅兰希顿与培根</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/13_梅努热_宗教改革与科学的理性">13_梅努热_宗教改革与科学的理性</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/14_霍顿_律法福音与圣约">14_霍顿_律法福音与圣约</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/15_帕顿_律师与神学家_斯卡利亚的释经学方案">15_帕顿_律师与神学家_斯卡利亚的释经学方案</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/16_马利_恩典与天父">16_马利_恩典与天父</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/17_普莱斯_新兴教会的教会论">17_普莱斯_新兴教会的教会论</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/18_埃斯皮诺萨_护教学作为牧养神学">18_埃斯皮诺萨_护教学作为牧养神学</a>
+</details>
+<details class="tree-folder" id="102-阅读-21-Theologia-et-Apologia-Rosenbladt-学习笔记">
+<summary class="tree-dir">学习笔记<a class="anchor-link" href="#102-阅读-21-Theologia-et-Apologia-Rosenbladt-学习笔记">#</a></summary>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/00_传记导论与作者简介">00_传记导论与作者简介</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/01_蒙哥马利_路德宗神学的护教推力">01_蒙哥马利_路德宗神学的护教推力</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/02_马林森_十字架的认识论">02_马林森_十字架的认识论</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/03_斯普罗尔_圣经无误论的理据">03_斯普罗尔_圣经无误论的理据</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据">04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范">05_缪勒_后基督教世界中的基督教与学术_路易斯的典范</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/06_里奇_路易斯论报道文体与圣经批评">06_里奇_路易斯论报道文体与圣经批评</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/07_弗朗西斯科_路德对伊斯兰教的批判与回应">07_弗朗西斯科_路德对伊斯兰教的批判与回应</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/08_马斯_悔改在路德神学发展中的位置">08_马斯_悔改在路德神学发展中的位置</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/09_帕克斯_路德宗对唯独圣经的解释与辩护">09_帕克斯_路德宗对唯独圣经的解释与辩护</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰">10_皮尔森_克姆尼茨的珍珠对路德的玫瑰</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/11_范福尔希斯_真基督教与路德宗正统_阿恩特">11_范福尔希斯_真基督教与路德宗正统_阿恩特</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/12_卡斯特尔_公民改革者_梅兰希顿与培根">12_卡斯特尔_公民改革者_梅兰希顿与培根</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/13_梅努热_宗教改革与科学的理性">13_梅努热_宗教改革与科学的理性</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/14_霍顿_律法福音与圣约">14_霍顿_律法福音与圣约</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/15_帕顿_律师与神学家_斯卡利亚的释经学方案">15_帕顿_律师与神学家_斯卡利亚的释经学方案</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/16_马利_恩典与天父">16_马利_恩典与天父</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/17_普莱斯_新兴教会的教会论">17_普莱斯_新兴教会的教会论</a>
+<a class="tree-file" href="102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/18_埃斯皮诺萨_护教学作为牧养神学">18_埃斯皮诺萨_护教学作为牧养神学</a>
 </details>
 </details>
 <details class="tree-folder" id="102-阅读-40-day-luther">

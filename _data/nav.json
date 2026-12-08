@@ -24194,14 +24194,494 @@
     "title": "17_各章推荐阅读资源",
     "prev_url": "102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/16_第十六章_如何行动_结语",
     "prev_title": "16_第十六章_如何行动_结语",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/README",
+    "next_title": "README"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/README.md",
+    "title": "README",
+    "prev_url": "102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/17_各章推荐阅读资源",
+    "prev_title": "17_各章推荐阅读资源",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/00_前言与导论",
+    "next_title": "00_前言与导论"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/00_前言与导论.md",
+    "title": "00_前言与导论",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/README",
+    "prev_title": "README",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/01_第一章_诸宗教的不相容",
+    "next_title": "01_第一章_诸宗教的不相容"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/01_第一章_诸宗教的不相容.md",
+    "title": "01_第一章_诸宗教的不相容",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/00_前言与导论",
+    "prev_title": "00_前言与导论",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_上",
+    "next_title": "02_第二章_上"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_上.md",
+    "title": "02_第二章_上",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/01_第一章_诸宗教的不相容",
+    "prev_title": "01_第一章_诸宗教的不相容",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_下",
+    "next_title": "03_第二章_下"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_下.md",
+    "title": "03_第二章_下",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/02_第二章_上",
+    "prev_title": "02_第二章_上",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_上",
+    "next_title": "04_第三章_上"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_上.md",
+    "title": "04_第三章_上",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/03_第二章_下",
+    "prev_title": "03_第二章_下",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_中",
+    "next_title": "05_第三章_中"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_中.md",
+    "title": "05_第三章_中",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/04_第三章_上",
+    "prev_title": "04_第三章_上",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_下",
+    "next_title": "06_第三章_下"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_下.md",
+    "title": "06_第三章_下",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/05_第三章_中",
+    "prev_title": "05_第三章_中",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_上",
+    "next_title": "07_第四章_上"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_上.md",
+    "title": "07_第四章_上",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/06_第三章_下",
+    "prev_title": "06_第三章_下",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_下",
+    "next_title": "08_第四章_下"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_下.md",
+    "title": "08_第四章_下",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/07_第四章_上",
+    "prev_title": "07_第四章_上",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/09_第五章_人的困境与基督教启示",
+    "next_title": "09_第五章_人的困境与基督教启示"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/09_第五章_人的困境与基督教启示.md",
+    "title": "09_第五章_人的困境与基督教启示",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/08_第四章_下",
+    "prev_title": "08_第四章_下",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/10_第六章_人心的渴望",
+    "next_title": "10_第六章_人心的渴望"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/10_第六章_人心的渴望.md",
+    "title": "10_第六章_人心的渴望",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/09_第五章_人的困境与基督教启示",
+    "prev_title": "09_第五章_人的困境与基督教启示",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章",
+    "next_title": "11_第七章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章.md",
+    "title": "11_第七章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/10_第六章_人心的渴望",
+    "prev_title": "10_第六章_人心的渴望",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/00_前言与导论",
+    "next_title": "00_前言与导论"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/00_前言与导论.md",
+    "title": "00_前言与导论",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/全文翻译/11_第七章",
+    "prev_title": "11_第七章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章",
+    "next_title": "01_第一章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章.md",
+    "title": "01_第一章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/00_前言与导论",
+    "prev_title": "00_前言与导论",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章",
+    "next_title": "02_第二章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章.md",
+    "title": "02_第二章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/01_第一章",
+    "prev_title": "01_第一章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章",
+    "next_title": "03_第三章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章.md",
+    "title": "03_第三章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/02_第二章",
+    "prev_title": "02_第二章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章",
+    "next_title": "04_第四章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章.md",
+    "title": "04_第四章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/03_第三章",
+    "prev_title": "03_第三章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章",
+    "next_title": "05_第五章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章.md",
+    "title": "05_第五章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/04_第四章",
+    "prev_title": "04_第四章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章",
+    "next_title": "06_第六章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章.md",
+    "title": "06_第六章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/05_第五章",
+    "prev_title": "05_第五章",
+    "next_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章",
+    "next_title": "07_第七章"
+  },
+  {
+    "path": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章.md",
+    "title": "07_第七章",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/06_第六章",
+    "prev_title": "06_第六章",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/README",
+    "next_title": "README"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/README.md",
+    "title": "README",
+    "prev_url": "102. 阅读/20_Tractatus_Logico-Theologicus_Montgomery/学习笔记/07_第七章",
+    "prev_title": "07_第七章",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/00_传记导论与作者简介",
+    "next_title": "00_传记导论与作者简介"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/00_传记导论与作者简介.md",
+    "title": "00_传记导论与作者简介",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/README",
+    "prev_title": "README",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/01_蒙哥马利_路德宗神学的护教推力",
+    "next_title": "01_蒙哥马利_路德宗神学的护教推力"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/01_蒙哥马利_路德宗神学的护教推力.md",
+    "title": "01_蒙哥马利_路德宗神学的护教推力",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/00_传记导论与作者简介",
+    "prev_title": "00_传记导论与作者简介",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/02_马林森_十字架的认识论",
+    "next_title": "02_马林森_十字架的认识论"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/02_马林森_十字架的认识论.md",
+    "title": "02_马林森_十字架的认识论",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/01_蒙哥马利_路德宗神学的护教推力",
+    "prev_title": "01_蒙哥马利_路德宗神学的护教推力",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/03_斯普罗尔_圣经无误论的理据",
+    "next_title": "03_斯普罗尔_圣经无误论的理据"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/03_斯普罗尔_圣经无误论的理据.md",
+    "title": "03_斯普罗尔_圣经无误论的理据",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/02_马林森_十字架的认识论",
+    "prev_title": "02_马林森_十字架的认识论",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "next_title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据.md",
+    "title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/03_斯普罗尔_圣经无误论的理据",
+    "prev_title": "03_斯普罗尔_圣经无误论的理据",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "next_title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范.md",
+    "title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "prev_title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/06_里奇_路易斯论报道文体与圣经批评",
+    "next_title": "06_里奇_路易斯论报道文体与圣经批评"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/06_里奇_路易斯论报道文体与圣经批评.md",
+    "title": "06_里奇_路易斯论报道文体与圣经批评",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "prev_title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "next_title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/07_弗朗西斯科_路德对伊斯兰教的批判与回应.md",
+    "title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/06_里奇_路易斯论报道文体与圣经批评",
+    "prev_title": "06_里奇_路易斯论报道文体与圣经批评",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/08_马斯_悔改在路德神学发展中的位置",
+    "next_title": "08_马斯_悔改在路德神学发展中的位置"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/08_马斯_悔改在路德神学发展中的位置.md",
+    "title": "08_马斯_悔改在路德神学发展中的位置",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "prev_title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "next_title": "09_帕克斯_路德宗对唯独圣经的解释与辩护"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/09_帕克斯_路德宗对唯独圣经的解释与辩护.md",
+    "title": "09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/08_马斯_悔改在路德神学发展中的位置",
+    "prev_title": "08_马斯_悔改在路德神学发展中的位置",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "next_title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰.md",
+    "title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "prev_title": "09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "next_title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/11_范福尔希斯_真基督教与路德宗正统_阿恩特.md",
+    "title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "prev_title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "next_title": "12_卡斯特尔_公民改革者_梅兰希顿与培根"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/12_卡斯特尔_公民改革者_梅兰希顿与培根.md",
+    "title": "12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "prev_title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/13_梅努热_宗教改革与科学的理性",
+    "next_title": "13_梅努热_宗教改革与科学的理性"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/13_梅努热_宗教改革与科学的理性.md",
+    "title": "13_梅努热_宗教改革与科学的理性",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "prev_title": "12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/14_霍顿_律法福音与圣约",
+    "next_title": "14_霍顿_律法福音与圣约"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/14_霍顿_律法福音与圣约.md",
+    "title": "14_霍顿_律法福音与圣约",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/13_梅努热_宗教改革与科学的理性",
+    "prev_title": "13_梅努热_宗教改革与科学的理性",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "next_title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/15_帕顿_律师与神学家_斯卡利亚的释经学方案.md",
+    "title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/14_霍顿_律法福音与圣约",
+    "prev_title": "14_霍顿_律法福音与圣约",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/16_马利_恩典与天父",
+    "next_title": "16_马利_恩典与天父"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/16_马利_恩典与天父.md",
+    "title": "16_马利_恩典与天父",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "prev_title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/17_普莱斯_新兴教会的教会论",
+    "next_title": "17_普莱斯_新兴教会的教会论"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/17_普莱斯_新兴教会的教会论.md",
+    "title": "17_普莱斯_新兴教会的教会论",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/16_马利_恩典与天父",
+    "prev_title": "16_马利_恩典与天父",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/18_埃斯皮诺萨_护教学作为牧养神学",
+    "next_title": "18_埃斯皮诺萨_护教学作为牧养神学"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/18_埃斯皮诺萨_护教学作为牧养神学.md",
+    "title": "18_埃斯皮诺萨_护教学作为牧养神学",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/17_普莱斯_新兴教会的教会论",
+    "prev_title": "17_普莱斯_新兴教会的教会论",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/00_传记导论与作者简介",
+    "next_title": "00_传记导论与作者简介"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/00_传记导论与作者简介.md",
+    "title": "00_传记导论与作者简介",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/全文翻译/18_埃斯皮诺萨_护教学作为牧养神学",
+    "prev_title": "18_埃斯皮诺萨_护教学作为牧养神学",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/01_蒙哥马利_路德宗神学的护教推力",
+    "next_title": "01_蒙哥马利_路德宗神学的护教推力"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/01_蒙哥马利_路德宗神学的护教推力.md",
+    "title": "01_蒙哥马利_路德宗神学的护教推力",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/00_传记导论与作者简介",
+    "prev_title": "00_传记导论与作者简介",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/02_马林森_十字架的认识论",
+    "next_title": "02_马林森_十字架的认识论"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/02_马林森_十字架的认识论.md",
+    "title": "02_马林森_十字架的认识论",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/01_蒙哥马利_路德宗神学的护教推力",
+    "prev_title": "01_蒙哥马利_路德宗神学的护教推力",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/03_斯普罗尔_圣经无误论的理据",
+    "next_title": "03_斯普罗尔_圣经无误论的理据"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/03_斯普罗尔_圣经无误论的理据.md",
+    "title": "03_斯普罗尔_圣经无误论的理据",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/02_马林森_十字架的认识论",
+    "prev_title": "02_马林森_十字架的认识论",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "next_title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据.md",
+    "title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/03_斯普罗尔_圣经无误论的理据",
+    "prev_title": "03_斯普罗尔_圣经无误论的理据",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "next_title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范.md",
+    "title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "prev_title": "04_里德尔巴格_基督教的根本事实_沃菲尔德论复活的证据",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/06_里奇_路易斯论报道文体与圣经批评",
+    "next_title": "06_里奇_路易斯论报道文体与圣经批评"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/06_里奇_路易斯论报道文体与圣经批评.md",
+    "title": "06_里奇_路易斯论报道文体与圣经批评",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "prev_title": "05_缪勒_后基督教世界中的基督教与学术_路易斯的典范",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "next_title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/07_弗朗西斯科_路德对伊斯兰教的批判与回应.md",
+    "title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/06_里奇_路易斯论报道文体与圣经批评",
+    "prev_title": "06_里奇_路易斯论报道文体与圣经批评",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/08_马斯_悔改在路德神学发展中的位置",
+    "next_title": "08_马斯_悔改在路德神学发展中的位置"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/08_马斯_悔改在路德神学发展中的位置.md",
+    "title": "08_马斯_悔改在路德神学发展中的位置",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "prev_title": "07_弗朗西斯科_路德对伊斯兰教的批判与回应",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "next_title": "09_帕克斯_路德宗对唯独圣经的解释与辩护"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/09_帕克斯_路德宗对唯独圣经的解释与辩护.md",
+    "title": "09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/08_马斯_悔改在路德神学发展中的位置",
+    "prev_title": "08_马斯_悔改在路德神学发展中的位置",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "next_title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰.md",
+    "title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "prev_title": "09_帕克斯_路德宗对唯独圣经的解释与辩护",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "next_title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/11_范福尔希斯_真基督教与路德宗正统_阿恩特.md",
+    "title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "prev_title": "10_皮尔森_克姆尼茨的珍珠对路德的玫瑰",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "next_title": "12_卡斯特尔_公民改革者_梅兰希顿与培根"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/12_卡斯特尔_公民改革者_梅兰希顿与培根.md",
+    "title": "12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "prev_title": "11_范福尔希斯_真基督教与路德宗正统_阿恩特",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/13_梅努热_宗教改革与科学的理性",
+    "next_title": "13_梅努热_宗教改革与科学的理性"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/13_梅努热_宗教改革与科学的理性.md",
+    "title": "13_梅努热_宗教改革与科学的理性",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "prev_title": "12_卡斯特尔_公民改革者_梅兰希顿与培根",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/14_霍顿_律法福音与圣约",
+    "next_title": "14_霍顿_律法福音与圣约"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/14_霍顿_律法福音与圣约.md",
+    "title": "14_霍顿_律法福音与圣约",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/13_梅努热_宗教改革与科学的理性",
+    "prev_title": "13_梅努热_宗教改革与科学的理性",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "next_title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/15_帕顿_律师与神学家_斯卡利亚的释经学方案.md",
+    "title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/14_霍顿_律法福音与圣约",
+    "prev_title": "14_霍顿_律法福音与圣约",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/16_马利_恩典与天父",
+    "next_title": "16_马利_恩典与天父"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/16_马利_恩典与天父.md",
+    "title": "16_马利_恩典与天父",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "prev_title": "15_帕顿_律师与神学家_斯卡利亚的释经学方案",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/17_普莱斯_新兴教会的教会论",
+    "next_title": "17_普莱斯_新兴教会的教会论"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/17_普莱斯_新兴教会的教会论.md",
+    "title": "17_普莱斯_新兴教会的教会论",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/16_马利_恩典与天父",
+    "prev_title": "16_马利_恩典与天父",
+    "next_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/18_埃斯皮诺萨_护教学作为牧养神学",
+    "next_title": "18_埃斯皮诺萨_护教学作为牧养神学"
+  },
+  {
+    "path": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/18_埃斯皮诺萨_护教学作为牧养神学.md",
+    "title": "18_埃斯皮诺萨_护教学作为牧养神学",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/17_普莱斯_新兴教会的教会论",
+    "prev_title": "17_普莱斯_新兴教会的教会论",
     "next_url": "102. 阅读/40-day-luther/01_Day_1",
     "next_title": "01_Day_1"
   },
   {
     "path": "102. 阅读/40-day-luther/01_Day_1.md",
     "title": "01_Day_1",
-    "prev_url": "102. 阅读/19_Mama_Bear_Apologetics_Ferrer/学习笔记/17_各章推荐阅读资源",
-    "prev_title": "17_各章推荐阅读资源",
+    "prev_url": "102. 阅读/21_Theologia_et_Apologia_Rosenbladt/学习笔记/18_埃斯皮诺萨_护教学作为牧养神学",
+    "prev_title": "18_埃斯皮诺萨_护教学作为牧养神学",
     "next_url": "102. 阅读/40-day-luther/02_Day_2",
     "next_title": "02_Day_2"
   },
