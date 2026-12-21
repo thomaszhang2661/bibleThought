@@ -2,7 +2,7 @@
 body_class: index-page
 ---
 
-共 3831 篇文章
+共 3869 篇文章
 
 <a class="tree-file" href="推荐资源">推荐资源</a>
 
@@ -4208,6 +4208,50 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/23_靠主应许养育儿女_Beeke/25_附录2_教会中的孩子们">25_附录2_教会中的孩子们</a>
 <a class="tree-file" href="102. 阅读/23_靠主应许养育儿女_Beeke/26_研习问题">26_研习问题</a>
 <a class="tree-file" href="102. 阅读/23_靠主应许养育儿女_Beeke/README">README</a>
+</details>
+<details class="tree-folder" id="102-阅读-24-爱的五种语言-Chapman">
+<summary class="tree-dir">24_爱的五种语言_Chapman<a class="anchor-link" href="#102-阅读-24-爱的五种语言-Chapman">#</a></summary>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/00_献词与致谢">00_献词与致谢</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/01_第一章_婚礼之后爱情发生了什么变化">01_第一章_婚礼之后爱情发生了什么变化</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/02_第二章_保持爱箱常满">02_第二章_保持爱箱常满</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/03_第三章_堕入情网">03_第三章_堕入情网</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/04_第四章_爱的语言之一_肯定的言词">04_第四章_爱的语言之一_肯定的言词</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/05_第五章_爱的语言之二_精心的时刻">05_第五章_爱的语言之二_精心的时刻</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/06_第六章_爱的语言之三_接受礼物">06_第六章_爱的语言之三_接受礼物</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/07_第七章_爱的语言之四_服务的行动">07_第七章_爱的语言之四_服务的行动</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/08_第八章_爱的语言之五_身体的接触">08_第八章_爱的语言之五_身体的接触</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/09_第九章_发现你的主要爱语">09_第九章_发现你的主要爱语</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/10_第十章_爱是一种抉择">10_第十章_爱是一种抉择</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/11_第十一章_爱能使情势改观">11_第十一章_爱能使情势改观</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/12_第十二章_爱那不可爱的">12_第十二章_爱那不可爱的</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/13_第十三章_作者心声">13_第十三章_作者心声</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/14_常见问题">14_常见问题</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/15_爱的语言测评_丈夫版">15_爱的语言测评_丈夫版</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/16_爱的语言测评_妻子版">16_爱的语言测评_妻子版</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/17_注释">17_注释</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/18_附录_中文版简介与简序">18_附录_中文版简介与简序</a>
+<a class="tree-file" href="102. 阅读/24_爱的五种语言_Chapman/19_附录_孩子们与爱的语言（旧版章节）">19_附录_孩子们与爱的语言（旧版章节）</a>
+</details>
+<details class="tree-folder" id="102-阅读-25-家庭呼召-Veith">
+<summary class="tree-dir">25_家庭呼召_Veith<a class="anchor-link" href="#102-阅读-25-家庭呼召-Veith">#</a></summary>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/00_前言">00_前言</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/01_第一章_导论_令人困惑的家庭">01_第一章_导论_令人困惑的家庭</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/02_第二章_养育等级中的呼召">02_第二章_养育等级中的呼召</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/03_第三章_婚姻">03_第三章_婚姻</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/04_第四章_丈夫的职分">04_第四章_丈夫的职分</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/05_第五章_妻子的职分">05_第五章_妻子的职分</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/06_第六章_性与呼召">06_第六章_性与呼召</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/07_第七章_婚姻的十字架">07_第七章_婚姻的十字架</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/08_第八章_为人父母">08_第八章_为人父母</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/09_第九章_父亲的职分">09_第九章_父亲的职分</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/10_第十章_母亲的职分">10_第十章_母亲的职分</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/11_第十一章_养育儿女">11_第十一章_养育儿女</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/12_第十二章_为人父母的十字架">12_第十二章_为人父母的十字架</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/13_第十三章_童年">13_第十三章_童年</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/14_第十四章_成长">14_第十四章_成长</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/15_第十五章_童年的十字架">15_第十五章_童年的十字架</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/16_第十六章_家庭中的其他成员">16_第十六章_家庭中的其他成员</a>
+<a class="tree-file" href="102. 阅读/25_家庭呼召_Veith/17_第十七章_结论_重建家庭">17_第十七章_结论_重建家庭</a>
 </details>
 <details class="tree-folder" id="102-阅读-40-day-luther">
 <summary class="tree-dir">40-day-luther<a class="anchor-link" href="#102-阅读-40-day-luther">#</a></summary>
