@@ -4289,6 +4289,43 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/31_注释">31_注释</a>
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/README_覆盖情况说明">README_覆盖情况说明</a>
 </details>
+<details class="tree-folder" id="102-阅读-27-我们所信的谎言">
+<summary class="tree-dir">27_我们所信的谎言<a class="anchor-link" href="#102-阅读-27-我们所信的谎言">#</a></summary>
+<details class="tree-folder" id="102-阅读-27-我们所信的谎言-chapters">
+<summary class="tree-dir">chapters<a class="anchor-link" href="#102-阅读-27-我们所信的谎言-chapters">#</a></summary>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/00_导言与引言">00_导言与引言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/01_第一课_心灵的战场">01_第一课_心灵的战场</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/02_第二课_谎言的代价">02_第二课_谎言的代价</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/03_第三课_拆除心灵营垒">03_第三课_拆除心灵营垒</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/04_第四课_关于自己的谎言">04_第四课_关于自己的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/05_第五课_关于他人的谎言">05_第五课_关于他人的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/06_第六课_关于生活的谎言">06_第六课_关于生活的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/07_第七课_关于上帝的谎言">07_第七课_关于上帝的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/08_第八课_男人所信的谎言">08_第八课_男人所信的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/09_第九课_女人所信的谎言">09_第九课_女人所信的谎言</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/10_第十课_关于真理的真理">10_第十课_关于真理的真理</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/11_第十一课_犯错乃人之常情">11_第十一课_犯错乃人之常情</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/12_第十二课_无法取悦所有人">12_第十二课_无法取悦所有人</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/13_第十三课_没有付出就没有收获">13_第十三课_没有付出就没有收获</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/14_第十四课_爱是永不止息">14_第十四课_爱是永不止息</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/15_第十五课_自恋与舍己">15_第十五课_自恋与舍己</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/16_第十六课_生活本是艰难">16_第十六课_生活本是艰难</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/17_第十七课_接受不能改变的">17_第十七课_接受不能改变的</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/18_第十八课_施比受更为有福">18_第十八课_施比受更为有福</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/19_第十九课_你是有价值的人">19_第十九课_你是有价值的人</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/20_第二十课_世界不欠你什么">20_第二十课_世界不欠你什么</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/21_第二十一课_得胜在于努力">21_第二十一课_得胜在于努力</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/22_第二十二课_你终将一死">22_第二十二课_你终将一死</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/23_第二十三课_耶稣会怎么想">23_第二十三课_耶稣会怎么想</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/24_第二十四课_基督的谦卑">24_第二十四课_基督的谦卑</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/25_第二十五课_持守到底">25_第二十五课_持守到底</a>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/chapters/26_附注与推荐阅读">26_附注与推荐阅读</a>
+</details>
+<details class="tree-folder" id="102-阅读-27-我们所信的谎言-study-notes">
+<summary class="tree-dir">study_notes<a class="anchor-link" href="#102-阅读-27-我们所信的谎言-study-notes">#</a></summary>
+<a class="tree-file" href="102. 阅读/27_我们所信的谎言/study_notes/00_小组学习问题">00_小组学习问题</a>
+</details>
+</details>
 <details class="tree-folder" id="102-阅读-40-day-luther">
 <summary class="tree-dir">40-day-luther<a class="anchor-link" href="#102-阅读-40-day-luther">#</a></summary>
 <a class="tree-file" href="102. 阅读/40-day-luther/01_Day_1">01_Day_1</a>
@@ -4637,43 +4674,6 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/我为何是路德宗信徒-以耶稣为中心/07-第七章-我们将永远活着">07-第七章-我们将永远活着</a>
 <a class="tree-file" href="102. 阅读/我为何是路德宗信徒-以耶稣为中心/08-第八章-圣职">08-第八章-圣职</a>
 <a class="tree-file" href="102. 阅读/我为何是路德宗信徒-以耶稣为中心/09-第九章-锡安在歌唱">09-第九章-锡安在歌唱</a>
-</details>
-<details class="tree-folder" id="102-阅读-我们所信的谎言">
-<summary class="tree-dir">我们所信的谎言<a class="anchor-link" href="#102-阅读-我们所信的谎言">#</a></summary>
-<details class="tree-folder" id="102-阅读-我们所信的谎言-chapters">
-<summary class="tree-dir">chapters<a class="anchor-link" href="#102-阅读-我们所信的谎言-chapters">#</a></summary>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/00_导言与引言">00_导言与引言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/01_第一课_心灵的战场">01_第一课_心灵的战场</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/02_第二课_谎言的代价">02_第二课_谎言的代价</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/03_第三课_拆除心灵营垒">03_第三课_拆除心灵营垒</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/04_第四课_关于自己的谎言">04_第四课_关于自己的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/05_第五课_关于他人的谎言">05_第五课_关于他人的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/06_第六课_关于生活的谎言">06_第六课_关于生活的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/07_第七课_关于上帝的谎言">07_第七课_关于上帝的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/08_第八课_男人所信的谎言">08_第八课_男人所信的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/09_第九课_女人所信的谎言">09_第九课_女人所信的谎言</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/10_第十课_关于真理的真理">10_第十课_关于真理的真理</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/11_第十一课_犯错乃人之常情">11_第十一课_犯错乃人之常情</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/12_第十二课_无法取悦所有人">12_第十二课_无法取悦所有人</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/13_第十三课_没有付出就没有收获">13_第十三课_没有付出就没有收获</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/14_第十四课_爱是永不止息">14_第十四课_爱是永不止息</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/15_第十五课_自恋与舍己">15_第十五课_自恋与舍己</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/16_第十六课_生活本是艰难">16_第十六课_生活本是艰难</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/17_第十七课_接受不能改变的">17_第十七课_接受不能改变的</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/18_第十八课_施比受更为有福">18_第十八课_施比受更为有福</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/19_第十九课_你是有价值的人">19_第十九课_你是有价值的人</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/20_第二十课_世界不欠你什么">20_第二十课_世界不欠你什么</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/21_第二十一课_得胜在于努力">21_第二十一课_得胜在于努力</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/22_第二十二课_你终将一死">22_第二十二课_你终将一死</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/23_第二十三课_耶稣会怎么想">23_第二十三课_耶稣会怎么想</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/24_第二十四课_基督的谦卑">24_第二十四课_基督的谦卑</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/25_第二十五课_持守到底">25_第二十五课_持守到底</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/26_附注与推荐阅读">26_附注与推荐阅读</a>
-</details>
-<details class="tree-folder" id="102-阅读-我们所信的谎言-study-notes">
-<summary class="tree-dir">study_notes<a class="anchor-link" href="#102-阅读-我们所信的谎言-study-notes">#</a></summary>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/study_notes/00_小组学习问题">00_小组学习问题</a>
-</details>
 </details>
 <details class="tree-folder" id="102-阅读-日常礼仪">
 <summary class="tree-dir">日常礼仪<a class="anchor-link" href="#102-阅读-日常礼仪">#</a></summary>
