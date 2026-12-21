@@ -33,6 +33,9 @@ Three modes depending on input:
 
 ## Mode C 决策：单篇文档
 
+**模型**：本 skill 启动的每个 Agent 调用都传 `model: "sonnet"`（翻译、校对、整理用 Sonnet 足够）。
+只有用户明确要求时才改用更强的模型。
+
 在启动任何 agent 之前，先量出文档行数，然后按下表决定 subagent 数量：
 
 ```bash
