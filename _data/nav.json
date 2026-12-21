@@ -29194,12 +29194,12 @@
     "title": "26_附注与推荐阅读",
     "prev_url": "102. 阅读/我们所信的谎言/chapters/25_第二十五课_持守到底",
     "prev_title": "25_第二十五课_持守到底",
-    "next_url": "102. 阅读/我们所信的谎言/study_notes/小组学习问题",
-    "next_title": "小组学习问题"
+    "next_url": "102. 阅读/我们所信的谎言/study_notes/00_小组学习问题",
+    "next_title": "00_小组学习问题"
   },
   {
-    "path": "102. 阅读/我们所信的谎言/study_notes/小组学习问题.md",
-    "title": "小组学习问题",
+    "path": "102. 阅读/我们所信的谎言/study_notes/00_小组学习问题.md",
+    "title": "00_小组学习问题",
     "prev_url": "102. 阅读/我们所信的谎言/chapters/26_附注与推荐阅读",
     "prev_title": "26_附注与推荐阅读",
     "next_url": "102. 阅读/日常礼仪/chapters/00_前言",
@@ -29208,8 +29208,8 @@
   {
     "path": "102. 阅读/日常礼仪/chapters/00_前言.md",
     "title": "00_前言",
-    "prev_url": "102. 阅读/我们所信的谎言/study_notes/小组学习问题",
-    "prev_title": "小组学习问题",
+    "prev_url": "102. 阅读/我们所信的谎言/study_notes/00_小组学习问题",
+    "prev_title": "00_小组学习问题",
     "next_url": "102. 阅读/日常礼仪/chapters/01_第一章_醒来",
     "next_title": "01_第一章_醒来"
   },

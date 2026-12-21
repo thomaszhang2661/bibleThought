@@ -4672,7 +4672,7 @@ body_class: index-page
 </details>
 <details class="tree-folder" id="102-阅读-我们所信的谎言-study-notes">
 <summary class="tree-dir">study_notes<a class="anchor-link" href="#102-阅读-我们所信的谎言-study-notes">#</a></summary>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/study_notes/小组学习问题">小组学习问题</a>
+<a class="tree-file" href="102. 阅读/我们所信的谎言/study_notes/00_小组学习问题">00_小组学习问题</a>
 </details>
 </details>
 <details class="tree-folder" id="102-阅读-日常礼仪">
