@@ -2,7 +2,7 @@
 body_class: index-page
 ---
 
-共 3902 篇文章
+共 3903 篇文章
 
 <a class="tree-file" href="推荐资源">推荐资源</a>
 
@@ -4669,6 +4669,10 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/24_第二十四课_基督的谦卑">24_第二十四课_基督的谦卑</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/25_第二十五课_持守到底">25_第二十五课_持守到底</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/26_附注与推荐阅读">26_附注与推荐阅读</a>
+</details>
+<details class="tree-folder" id="102-阅读-我们所信的谎言-study-notes">
+<summary class="tree-dir">study_notes<a class="anchor-link" href="#102-阅读-我们所信的谎言-study-notes">#</a></summary>
+<a class="tree-file" href="102. 阅读/我们所信的谎言/study_notes/小组学习问题">小组学习问题</a>
 </details>
 </details>
 <details class="tree-folder" id="102-阅读-日常礼仪">
