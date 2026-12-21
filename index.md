@@ -2,7 +2,7 @@
 body_class: index-page
 ---
 
-共 3899 篇文章
+共 3902 篇文章
 
 <a class="tree-file" href="推荐资源">推荐资源</a>
 
@@ -4283,7 +4283,10 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/25_附录A_爱与尊重词典">25_附录A_爱与尊重词典</a>
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/26_附录B_爱与尊重小测验">26_附录B_爱与尊重小测验</a>
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/27_附录C_如何让配偶满足你的要求">27_附录C_如何让配偶满足你的要求</a>
-<a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_如果你的丈夫是个工作狂……">28_附录D_如果你的丈夫是个工作狂……</a>
+<a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_爱与尊重模式的例外情况">28_附录D_爱与尊重模式的例外情况</a>
+<a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/29_附录E_如果你的丈夫是个工作狂">29_附录E_如果你的丈夫是个工作狂</a>
+<a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/30_致谢">30_致谢</a>
+<a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/31_注释">31_注释</a>
 <a class="tree-file" href="102. 阅读/26_Love_and_Respect_Eggerichs/README_覆盖情况说明">README_覆盖情况说明</a>
 </details>
 <details class="tree-folder" id="102-阅读-40-day-luther">
@@ -4650,7 +4653,7 @@ body_class: index-page
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/08_第八课_男人所信的谎言">08_第八课_男人所信的谎言</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/09_第九课_女人所信的谎言">09_第九课_女人所信的谎言</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/10_第十课_关于真理的真理">10_第十课_关于真理的真理</a>
-<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/11_第十一课_我必须完美">11_第十一课_我必须完美</a>
+<a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/11_第十一课_犯错乃人之常情">11_第十一课_犯错乃人之常情</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/12_第十二课_无法取悦所有人">12_第十二课_无法取悦所有人</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/13_第十三课_没有付出就没有收获">13_第十三课_没有付出就没有收获</a>
 <a class="tree-file" href="102. 阅读/我们所信的谎言/chapters/14_第十四课_爱是永不止息">14_第十四课_爱是永不止息</a>

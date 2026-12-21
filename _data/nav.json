@@ -26914,22 +26914,46 @@
     "title": "27_附录C_如何让配偶满足你的要求",
     "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/26_附录B_爱与尊重小测验",
     "prev_title": "26_附录B_爱与尊重小测验",
-    "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_如果你的丈夫是个工作狂……",
-    "next_title": "28_附录D_如果你的丈夫是个工作狂……"
+    "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_爱与尊重模式的例外情况",
+    "next_title": "28_附录D_爱与尊重模式的例外情况"
   },
   {
-    "path": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_如果你的丈夫是个工作狂…….md",
-    "title": "28_附录D_如果你的丈夫是个工作狂……",
+    "path": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_爱与尊重模式的例外情况.md",
+    "title": "28_附录D_爱与尊重模式的例外情况",
     "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/27_附录C_如何让配偶满足你的要求",
     "prev_title": "27_附录C_如何让配偶满足你的要求",
+    "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/29_附录E_如果你的丈夫是个工作狂",
+    "next_title": "29_附录E_如果你的丈夫是个工作狂"
+  },
+  {
+    "path": "102. 阅读/26_Love_and_Respect_Eggerichs/29_附录E_如果你的丈夫是个工作狂.md",
+    "title": "29_附录E_如果你的丈夫是个工作狂",
+    "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_爱与尊重模式的例外情况",
+    "prev_title": "28_附录D_爱与尊重模式的例外情况",
+    "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/30_致谢",
+    "next_title": "30_致谢"
+  },
+  {
+    "path": "102. 阅读/26_Love_and_Respect_Eggerichs/30_致谢.md",
+    "title": "30_致谢",
+    "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/29_附录E_如果你的丈夫是个工作狂",
+    "prev_title": "29_附录E_如果你的丈夫是个工作狂",
+    "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/31_注释",
+    "next_title": "31_注释"
+  },
+  {
+    "path": "102. 阅读/26_Love_and_Respect_Eggerichs/31_注释.md",
+    "title": "31_注释",
+    "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/30_致谢",
+    "prev_title": "30_致谢",
     "next_url": "102. 阅读/26_Love_and_Respect_Eggerichs/README_覆盖情况说明",
     "next_title": "README_覆盖情况说明"
   },
   {
     "path": "102. 阅读/26_Love_and_Respect_Eggerichs/README_覆盖情况说明.md",
     "title": "README_覆盖情况说明",
-    "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/28_附录D_如果你的丈夫是个工作狂……",
-    "prev_title": "28_附录D_如果你的丈夫是个工作狂……",
+    "prev_url": "102. 阅读/26_Love_and_Respect_Eggerichs/31_注释",
+    "prev_title": "31_注释",
     "next_url": "102. 阅读/40-day-luther/01_Day_1",
     "next_title": "01_Day_1"
   },
@@ -29042,12 +29066,12 @@
     "title": "10_第十课_关于真理的真理",
     "prev_url": "102. 阅读/我们所信的谎言/chapters/09_第九课_女人所信的谎言",
     "prev_title": "09_第九课_女人所信的谎言",
-    "next_url": "102. 阅读/我们所信的谎言/chapters/11_第十一课_我必须完美",
-    "next_title": "11_第十一课_我必须完美"
+    "next_url": "102. 阅读/我们所信的谎言/chapters/11_第十一课_犯错乃人之常情",
+    "next_title": "11_第十一课_犯错乃人之常情"
   },
   {
-    "path": "102. 阅读/我们所信的谎言/chapters/11_第十一课_我必须完美.md",
-    "title": "11_第十一课_我必须完美",
+    "path": "102. 阅读/我们所信的谎言/chapters/11_第十一课_犯错乃人之常情.md",
+    "title": "11_第十一课_犯错乃人之常情",
     "prev_url": "102. 阅读/我们所信的谎言/chapters/10_第十课_关于真理的真理",
     "prev_title": "10_第十课_关于真理的真理",
     "next_url": "102. 阅读/我们所信的谎言/chapters/12_第十二课_无法取悦所有人",
@@ -29056,8 +29080,8 @@
   {
     "path": "102. 阅读/我们所信的谎言/chapters/12_第十二课_无法取悦所有人.md",
     "title": "12_第十二课_无法取悦所有人",
-    "prev_url": "102. 阅读/我们所信的谎言/chapters/11_第十一课_我必须完美",
-    "prev_title": "11_第十一课_我必须完美",
+    "prev_url": "102. 阅读/我们所信的谎言/chapters/11_第十一课_犯错乃人之常情",
+    "prev_title": "11_第十一课_犯错乃人之常情",
     "next_url": "102. 阅读/我们所信的谎言/chapters/13_第十三课_没有付出就没有收获",
     "next_title": "13_第十三课_没有付出就没有收获"
   },
